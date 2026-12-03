@@ -52,6 +52,12 @@ defaults:
 include:
   - CNAME
 
+# docs.poesis.cloud forwards to https://poesis.cloud/docs/ (3 December 2026): its pages are the forwarding pages of
+# this collection (scripts/build-redirects.mjs); the sources of the former documentation are excluded below.
+collections:
+  redirects:
+    output: true
+
 exclude:
   - .vscode/
   - .github/
@@ -63,3 +69,16 @@ exclude:
   - _sources/
   # GSM specifications hidden until publication (strategy: publication target ~Oct 2026)
   - gsm/specifications/
+  # The former documentation, now on https://poesis.cloud/docs/: kept for its history, no longer built.
+  - index.md
+  - milestones.md
+  - saf/
+  - gsm/
+  - oip/
+  - sie/
+  - sim/
+  - sis/
+  - scripts/
+  - redirects.tsv
+  - CONTRIBUTING.md
+  - TRADEMARK.md
