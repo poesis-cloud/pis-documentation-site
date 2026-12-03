@@ -1,5 +1,10 @@
 # Poesis Documentation
 
+> **docs.poesis.cloud forwards to [poesis.cloud/docs](https://poesis.cloud/docs/)**, where the documentation lives since
+> 29 November 2026 ([pis-corporate-site](https://github.com/poesis-cloud/pis-corporate-site), `src/content/docs`). This
+> repository publishes only the pages that forward each former address (`redirect/`, built by
+> `scripts/build-redirects.mjs` from `redirects.tsv`); the sources below are kept for their history.
+
 Source of [docs.poesis.cloud](https://docs.poesis.cloud) — the user documentation for Poesis
 solutions and products (OIP, SIE, SIS, GSM, SAF, SIM). The corporate site lives at
 [poesis.cloud](https://poesis.cloud) ([poesis-cloud/corporate](https://github.com/poesis-cloud/corporate)).
