@@ -1,5 +1,5 @@
 title: Poesis Documentation
-description: User documentation for Poesis solutions and products — OIP, SIE, SIS, GSM, SAF, SIM
+description: User documentation for Poesis solutions and products — OIP, SIE, GSM, SAF
 url: "https://docs.poesis.cloud"
 baseurl: ""
 
@@ -76,8 +76,6 @@ exclude:
   - gsm/
   - oip/
   - sie/
-  - sim/
-  - sis/
   - scripts/
   - redirects.tsv
   - CONTRIBUTING.md

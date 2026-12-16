@@ -15,7 +15,7 @@ Poesis builds products that bring **systemic governance** to organizations — r
 
 ## Solutions
 
-Poesis is layered: the **GSM** standard, the **SIE** engine that implements it, **SIS** to source definitions into it, domain applications built on top such as **OIP** for the IT domain, **SAF** to build them, and **SIM**, an early-stage language model grounded in GSM and SIE context. Each solution below groups the products it ships. Delivery language across this site follows the canonical **[Milestones & Versions]({% link milestones.md %})** page.
+Poesis is layered: the **GSM** standard, the **SIE** engine that implements it, domain applications built on top such as **OIP** for the IT domain, and **SAF** to build them. Each solution below groups the products it ships. Delivery language across this site follows the canonical **[Milestones & Versions]({% link milestones.md %})** page.
 
 ### [OIP — Organizational Intelligence Platform]({% link oip/index.md %})
 
@@ -41,15 +41,6 @@ The reference implementation of GSM: the engine that hosts governed definitions,
 - **[MCP]({% link sie/mcp/index.md %})** — the planned Model Context Protocol server giving AI agents governed SIE context; early stage. *Documentation in construction.*
 - [Roadmap]({% link sie/roadmap.md %}) — engine-level capabilities planned across the SIE products
 
-### [SIS — Systemic Intelligence Sourcing]({% link sis/index.md %})
-
-Sources GSM definitions from external artifacts — starting with code repositories — through a collaborative blackboard, feeding the SIE Definition Manager.
-
-- **[Code Sourcer]({% link sis/code-sourcer/index.md %})** — client pipeline that sources IT artifacts — code, API contracts, infrastructure — into governed GSM definitions on the Blackboard Manager. *Documentation in construction.*
-  - [Features]({% link sis/code-sourcer/features.md %}) — the capability catalogue with milestones
-- **[Blackboard Manager]({% link sis/blackboard-manager/index.md %})** — collaborative definition-sourcing service with a sealed, byte-stable contribution lifecycle and an append-only audit ledger. *Documentation in construction.*
-  - [Features]({% link sis/blackboard-manager/features.md %}) — the capability catalogue with milestones
-
 ### [GSM — the standard]({% link gsm/index.md %})
 
 The **Generative System Model (GSM)** is the vendor-neutral standard for the THINK side of IT — *defining and governing* systems, the way OpenTelemetry standardized *observing* them. It turns governance from prose that *describes* systems into definitions that *generate* them, and every Poesis product implements it. GSM is at v1.0 — normative content frozen, publication of the document set pending — source-available under BUSL-1.1 and developed as a candidate for contribution as an open standard.
@@ -74,8 +65,3 @@ A framework for building self-evolving agentic organizations — a deterministic
 - **[Agentic Workspace]({% link saf/agentic-workspace/index.md %})** — the shared remote workspace for agentic workflow artifacts. *Documentation in construction.*
   - [Features]({% link saf/agentic-workspace/features.md %}) — the capability catalogue with milestones
 
-### [SIM — Systemic Intelligence Model]({% link sim/index.md %})
-
-An early-stage effort toward a language model grounded in GSM definitions and SIE governed context. Nothing is released yet.
-
-- **[LM]({% link sim/lm/index.md %})** — the SIM language model, exploring training against GSM / SIE governed context. *Documentation in construction.*

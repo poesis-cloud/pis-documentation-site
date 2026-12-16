@@ -19,4 +19,4 @@ From that truth, OIP generates IT artifacts, simulates impacts, and evaluates co
 
 - **[Web Application]({% link oip/web-application/index.md %})** — the application every IT profile works in, for defining, governing, regulating, and supervising the IT landscape. Start with **[Getting Started]({% link oip/web-application/getting-started.md %})**, then **[General Usage]({% link oip/web-application/general-usage.md %})** and the role-specific **[Usage Scenarios]({% link oip/web-application/usage-scenarios/index.md %})**.
 
-Truth sourcing — keeping IT information aligned with reality as GSM Definitions — is provided by **[SIS]({% link sis/index.md %})** and its **[Code Sourcer]({% link sis/code-sourcer/index.md %})**.
+Truth sourcing — keeping IT information aligned with reality as GSM Definitions — is provided by the **Code Sourcer** of SIE.

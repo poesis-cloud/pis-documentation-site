@@ -9,7 +9,7 @@ has_children: true
 
 {: .no_toc }
 
-The **Systemic Intelligence Engine (SIE)** is the reference implementation of **[GSM]({% link gsm/index.md %})**: the engine that hosts governed definitions, enforces their lifecycle, evaluates Norms, and executes Mechanisms. Definitions sourced from external artifacts reach it through **[SIS]({% link sis/index.md %})**, and domain applications such as **[OIP]({% link oip/index.md %})** are built on top of it.
+The **Systemic Intelligence Engine (SIE)** is the reference implementation of **[GSM]({% link gsm/index.md %})**: the engine that hosts governed definitions, enforces their lifecycle, evaluates Norms, and executes Mechanisms. Definitions sourced from external artifacts reach it through its **Code Sourcer** and **Blackboard Manager**, and domain applications such as **[OIP]({% link oip/index.md %})** are built on top of it.
 
 What Kubernetes is to software infrastructures, the Systemic Intelligence Engine is to governed systems: a small, fixed core of primitives, reconciled continuously, with everything domain-specific expressed as typed definitions on top. Start with **[The mental model]({% link sie/mental-model.md %})** for the loop that makes this work.
 

@@ -11,7 +11,7 @@ redirect_from:
 # Definition Manager Features
 {: .no_toc }
 
-Capability catalogue for the Definition Manager, grouped by functional component. Capabilities of the other SIE products live on their own pages — see the [Definition Operator features]({% link sie/operator/features.md %}), the [MCP]({% link sie/mcp/index.md %}) product for Model Context Protocol access, the engine-level [SIE Roadmap]({% link sie/roadmap.md %}), and, for definition sourcing, the SIS [Blackboard Manager features]({% link sis/blackboard-manager/features.md %}).
+Capability catalogue for the Definition Manager, grouped by functional component. Capabilities of the other SIE products live on their own pages — see the [Definition Operator features]({% link sie/operator/features.md %}), the [MCP]({% link sie/mcp/index.md %}) product for Model Context Protocol access, the engine-level [SIE Roadmap]({% link sie/roadmap.md %}), and, for definition sourcing, the Blackboard Manager.
 
 ## Table of contents
 {: .no_toc .text-delta }
